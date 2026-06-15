@@ -1,0 +1,438 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:linear-gradient(135deg,#020617,#0f172a);
+    padding:20px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.container{
+    width:100%;
+    max-width:1300px;
+    background:#1e293b;
+    padding:30px;
+    border-radius:25px;
+    box-shadow:0 15px 40px rgba(0,0,0,.4);
+}
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:25px;
+}
+
+h1{
+    color:#fff;
+    font-size:2.5rem;
+}
+
+h2{
+    color:#fff;
+    margin-bottom:15px;
+}
+
+button{
+    border:none;
+    outline:none;
+    cursor:pointer;
+    border-radius:10px;
+    padding:12px 18px;
+    color:#fff;
+    font-size:15px;
+    transition:.3s;
+}
+
+#themeBtn{
+    background:#8b5cf6;
+}
+
+#themeBtn:hover{
+    background:#7c3aed;
+}
+
+/* Search */
+
+.search-box{
+    margin-bottom:20px;
+}
+
+.search-box input{
+    width:100%;
+    padding:15px;
+    border:none;
+    outline:none;
+    border-radius:12px;
+    font-size:16px;
+}
+
+/* Calendar Header */
+
+.calendar-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#0f172a;
+    padding:20px;
+    border-radius:15px;
+    margin-bottom:20px;
+}
+
+.calendar-header button{
+    background:#3b82f6;
+}
+
+.calendar-header button:hover{
+    background:#2563eb;
+}
+
+#monthYear{
+    color:#fff;
+}
+
+/* Week Days */
+
+.weekdays{
+    display:grid;
+    grid-template-columns:repeat(7,1fr);
+    gap:10px;
+    margin-bottom:10px;
+}
+
+.weekdays div{
+    background:#1d4ed8;
+    color:#fff;
+    text-align:center;
+    padding:12px;
+    border-radius:10px;
+    font-weight:600;
+}
+
+/* Calendar */
+
+.calendar{
+    display:grid;
+    grid-template-columns:repeat(7,1fr);
+    gap:10px;
+    margin-bottom:25px;
+}
+
+.day{
+    background:#0f172a;
+    min-height:90px;
+    border-radius:12px;
+    padding:10px;
+    color:#fff;
+    cursor:pointer;
+    transition:.3s;
+    position:relative;
+}
+
+.day:hover{
+    transform:translateY(-3px);
+}
+
+.today{
+    border:2px solid #22c55e;
+}
+
+.event-day{
+    background:#1d4ed8;
+}
+
+/* Event Form */
+
+.event-form{
+    background:#0f172a;
+    padding:25px;
+    border-radius:15px;
+    margin-bottom:25px;
+}
+
+.event-form input,
+.event-form select{
+    width:100%;
+    padding:14px;
+    margin-bottom:12px;
+    border:none;
+    outline:none;
+    border-radius:10px;
+    font-size:15px;
+}
+
+.event-form button{
+    width:100%;
+    background:#22c55e;
+}
+
+.event-form button:hover{
+    background:#16a34a;
+}
+
+/* Stats */
+
+.stats-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:15px;
+    margin-bottom:25px;
+}
+
+.stat-card{
+    background:#1d4ed8;
+    padding:25px;
+    text-align:center;
+    border-radius:15px;
+}
+
+.stat-card h3{
+    color:#fff;
+    font-size:2rem;
+    margin-bottom:10px;
+}
+
+.stat-card p{
+    color:#dbeafe;
+}
+
+/* Events */
+
+.events-section{
+    background:#0f172a;
+    padding:25px;
+    border-radius:15px;
+    margin-bottom:25px;
+}
+
+.event-item{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#1e293b;
+    padding:15px;
+    border-radius:12px;
+    margin-bottom:12px;
+}
+
+.event-info{
+    color:#fff;
+}
+
+.event-title{
+    font-size:18px;
+    font-weight:600;
+}
+
+.event-date{
+    color:#cbd5e1;
+    margin-top:5px;
+}
+
+.event-category{
+    display:inline-block;
+    padding:5px 10px;
+    border-radius:20px;
+    margin-top:8px;
+    font-size:13px;
+    font-weight:600;
+}
+
+/* Category Colors */
+
+.birthday{
+    background:#22c55e;
+    color:#fff;
+}
+
+.meeting{
+    background:#3b82f6;
+    color:#fff;
+}
+
+.work{
+    background:#f59e0b;
+    color:#fff;
+}
+
+.personal{
+    background:#ec4899;
+    color:#fff;
+}
+
+.event-actions{
+    display:flex;
+    gap:10px;
+}
+
+.edit-btn{
+    background:#3b82f6;
+}
+
+.edit-btn:hover{
+    background:#2563eb;
+}
+
+.delete-btn{
+    background:#ef4444;
+}
+
+.delete-btn:hover{
+    background:#dc2626;
+}
+
+/* Actions */
+
+.action-buttons{
+    display:flex;
+    gap:15px;
+}
+
+.action-buttons button{
+    flex:1;
+}
+
+.action-buttons button:first-child{
+    background:#22c55e;
+}
+
+.action-buttons button:first-child:hover{
+    background:#16a34a;
+}
+
+.action-buttons button:last-child{
+    background:#ef4444;
+}
+
+.action-buttons button:last-child:hover{
+    background:#dc2626;
+}
+
+/* Toast */
+
+#toast{
+    position:fixed;
+    top:20px;
+    right:20px;
+    background:#22c55e;
+    color:#fff;
+    padding:12px 20px;
+    border-radius:10px;
+    opacity:0;
+    transition:.3s;
+    z-index:999;
+}
+
+#toast.show{
+    opacity:1;
+}
+
+/* Light Mode */
+
+.light-mode{
+    background:#f1f5f9;
+}
+
+.light-mode .container{
+    background:#ffffff;
+}
+
+.light-mode h1,
+.light-mode h2,
+.light-mode #monthYear{
+    color:#111827;
+}
+
+.light-mode .calendar-header,
+.light-mode .event-form,
+.light-mode .events-section{
+    background:#e5e7eb;
+}
+
+.light-mode .day{
+    background:#ffffff;
+    color:#111827;
+    border:1px solid #cbd5e1;
+}
+
+.light-mode .event-item{
+    background:#ffffff;
+    border:1px solid #cbd5e1;
+}
+
+.light-mode .event-info{
+    color:#111827;
+}
+
+/* Responsive */
+
+@media(max-width:992px){
+
+    .stats-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+}
+
+@media(max-width:768px){
+
+    header{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    h1{
+        text-align:center;
+        font-size:2rem;
+    }
+
+    .calendar{
+        gap:5px;
+    }
+
+    .day{
+        min-height:70px;
+        font-size:14px;
+    }
+
+    .event-item{
+        flex-direction:column;
+        align-items:flex-start;
+        gap:10px;
+    }
+
+    .action-buttons{
+        flex-direction:column;
+    }
+}
+
+@media(max-width:480px){
+
+    .container{
+        padding:20px;
+    }
+
+    h1{
+        font-size:1.7rem;
+    }
+
+    .stats-grid{
+        grid-template-columns:1fr;
+    }
+
+    .weekdays div{
+        font-size:12px;
+        padding:8px;
+    }
+
+    .day{
+        min-height:60px;
+        font-size:12px;
+    }
+}

@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calendar Planner Pro V2</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+
+            <h1>📅 Calendar Planner Pro V2</h1>
+
+            <button id="themeBtn">
+                🌙 Dark Mode
+            </button>
+
+        </header>
+
+        <!-- Search -->
+
+        <div class="search-box">
+
+            <input type="text"
+                id="searchInput"
+                placeholder="🔍 Search Events...">
+
+        </div>
+
+        <!-- Calendar Navigation -->
+
+        <div class="calendar-header">
+
+            <button id="prevMonth">
+                ⬅
+            </button>
+
+            <h2 id="monthYear">
+                June 2026
+            </h2>
+
+            <button id="nextMonth">
+                ➡
+            </button>
+
+        </div>
+
+        <!-- Week Days -->
+
+        <div class="weekdays">
+
+            <div>Sun</div>
+            <div>Mon</div>
+            <div>Tue</div>
+            <div>Wed</div>
+            <div>Thu</div>
+            <div>Fri</div>
+            <div>Sat</div>
+
+        </div>
+
+        <!-- Calendar -->
+
+        <div id="calendar"
+            class="calendar">
+        </div>
+
+        <!-- Add Event -->
+
+        <div class="event-form">
+
+            <h2>➕ Add Event</h2>
+
+            <input type="text"
+                id="eventTitle"
+                placeholder="Event Title">
+
+            <input type="date"
+                id="eventDate">
+
+            <select id="eventCategory">
+
+                <option value="Birthday">
+                    🎂 Birthday
+                </option>
+
+                <option value="Meeting">
+                    💼 Meeting
+                </option>
+
+                <option value="Work">
+                    📊 Work
+                </option>
+
+                <option value="Personal">
+                    🏠 Personal
+                </option>
+
+            </select>
+
+            <button onclick="addEvent()">
+                Save Event
+            </button>
+
+        </div>
+
+        <!-- Dashboard Stats -->
+
+        <div class="stats-grid">
+
+            <div class="stat-card">
+
+                <h3 id="totalEvents">
+                    0
+                </h3>
+
+                <p>Total Events</p>
+
+            </div>
+
+            <div class="stat-card">
+
+                <h3 id="upcomingEventsCount">
+                    0
+                </h3>
+
+                <p>Upcoming Events</p>
+
+            </div>
+
+            <div class="stat-card">
+
+                <h3 id="todayEvents">
+                    0
+                </h3>
+
+                <p>Today's Events</p>
+
+            </div>
+
+            <div class="stat-card">
+
+                <h3 id="monthEvents">
+                    0
+                </h3>
+
+                <p>This Month</p>
+
+            </div>
+
+        </div>
+
+        <!-- Today's Events -->
+
+        <div class="events-section">
+
+            <h2>📍 Today's Events</h2>
+
+            <div id="todayEventList"></div>
+
+        </div>
+
+        <!-- Upcoming Events -->
+
+        <div class="events-section">
+
+            <h2>📌 Upcoming Events</h2>
+
+            <div id="eventList"></div>
+
+        </div>
+
+        <!-- Quick Actions -->
+
+        <div class="action-buttons">
+
+            <button
+                onclick="exportEvents()">
+
+                📥 Export Events
+
+            </button>
+
+            <button
+                onclick="clearAllEvents()">
+
+                🗑 Clear All Events
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- Toast -->
+
+    <div id="toast"></div>
+
+    <script src="js/app.js"></script>
+
+</body>
+
+</html>
